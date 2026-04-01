@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+workflow.db
+*.db
+workflow_decision_platform.egg-info/
+.DS_Store
